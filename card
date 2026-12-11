@@ -1,0 +1,84 @@
+<iframe 
+    srcdoc='
+    <!DOCTYPE html>
+    <html lang="ru">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body { background-color: #0f0f0f; font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif; color: #ffffff; padding: 20px; margin: 0; display: flex; justify-content: center; }
+        .cards-container { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; max-width: 800px; width: 100%; }
+        .card { background-color: #1e1e1e; border: 1px solid #333; border-radius: 12px; padding: 24px; cursor: pointer; transition: all 0.3s ease; position: relative; overflow: hidden; }
+        .card:hover { border-color: #f5b041; transform: translateY(-2px); }
+        .card-header { display: flex; align-items: center; gap: 15px; margin-bottom: 12px; }
+        .card-icon { width: 28px; height: 28px; fill: none; stroke: #f5b041; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+        .card-title { font-size: 18px; font-weight: 700; margin: 0; }
+        .card-desc { font-size: 14px; color: #b0b0b0; margin: 0; line-height: 1.5; }
+        .card-details { display: grid; grid-template-rows: 0fr; transition: grid-template-rows 0.3s ease-out; }
+        .card-details-inner { overflow: hidden; }
+        .card-details p { margin: 0; padding-top: 15px; border-top: 1px solid #333; margin-top: 15px; font-size: 14px; color: #e0e0e0; line-height: 1.6; }
+        .card.active { background-color: #252525; border-color: #f5b041; box-shadow: 0 4px 15px rgba(245, 176, 65, 0.1); }
+        .card.active .card-details { grid-template-rows: 1fr; }
+        @media (max-width: 600px) { .cards-container { grid-template-columns: 1fr; } }
+    </style>
+    </head>
+    <body>
+    <div class="cards-container">
+        <div class="card" onclick="this.classList.toggle('"'"'active'"'"')">
+            <div class="card-header">
+                <svg class="card-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                <h3 class="card-title">Скорость</h3>
+            </div>
+            <p class="card-desc">Движение к результату без лишних задержек.</p>
+            <div class="card-details"><div class="card-details-inner"><p>Выстроенные процессы и отлаженная система обучения.</p></div></div>
+        </div>
+        <div class="card" onclick="this.classList.toggle('"'"'active'"'"')">
+            <div class="card-header">
+                <svg class="card-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+                <h3 class="card-title">Точность</h3>
+            </div>
+            <p class="card-desc">Четкое выполнение каждого этапа.</p>
+            <div class="card-details"><div class="card-details-inner"><p>У нас нет «воды» и лишних действий. Каждое занятие направлено на отработку конкретных навыков, необходимых для сдачи экзамена и уверенного вождения в реальной жизни.</p></div></div>
+        </div>
+        <div class="card" onclick="this.classList.toggle('"'"'active'"'"')">
+            <div class="card-header">
+                <svg class="card-icon" viewBox="0 0 24 24"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"></path><circle cx="12" cy="12" r="4"></circle></svg>
+                <h3 class="card-title">Технологии</h3>
+            </div>
+            <p class="card-desc">Инструменты для организации процесса.</p>
+            <div class="card-details"><div class="card-details-inner"><p>Современный автопарк, цифровые учебные материалы и уникальный подход к обучению.</p></div></div>
+        </div>
+        <div class="card" onclick="this.classList.toggle('"'"'active'"'"')">
+            <div class="card-header">
+                <svg class="card-icon" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                <h3 class="card-title">Команда</h3>
+            </div>
+            <p class="card-desc">Совместная работа сотрудников.</p>
+            <div class="card-details"><div class="card-details-inner"><p>Инструктор — часть единой системы обучения.</p></div></div>
+        </div>
+        <div class="card" onclick="this.classList.toggle('"'"'active'"'"')">
+            <div class="card-header">
+                <svg class="card-icon" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                <h3 class="card-title">Контроль</h3>
+            </div>
+            <p class="card-desc">Соблюдение стандартов и качества.</p>
+            <div class="card-details"><div class="card-details-inner"><p>Мы строго следим за качеством занятий. Отзывы, рейтинги инструкторов и внутренние проверки гарантируют, что каждый ученик получает услуги высшего стандарта.</p></div></div>
+        </div>
+        <div class="card" onclick="this.classList.toggle('"'"'active'"'"')">
+            <div class="card-header">
+                <svg class="card-icon" viewBox="0 0 24 24"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path><path d="M4 22h16"></path><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path><path d="M18 2H6v7a6 6 0 0 0 12 0V2z"></path></svg>
+                <h3 class="card-title">Результат</h3>
+            </div>
+            <p class="card-desc">Ученик получает возможность водить.</p>
+            <div class="card-details"><div class="card-details-inner"><p>Наш главный KPI — не количество проданных договоров, а то, что клиент уверенно чувствует себя за рулем, сдает экзамен с первого раза и получает права.</p></div></div>
+        </div>
+    </div>
+    <script>
+        function toggleCard(card) { card.classList.toggle('"'"'active'"'"'); }
+    </script>
+    </body>
+    </html>
+    ' 
+    style="width: 100%; height: 650px; border: none; border-radius: 12px; overflow: hidden;" 
+    title="Интерактивные карточки">
+</iframe>
